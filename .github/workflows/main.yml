@@ -18,7 +18,7 @@ jobs:
       - name: Install Requests
         run: pip install requests
       - name: Execute Script
-        run: python update_list2.py
+        run: python update_list.py
       - name: Commit and Push
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
