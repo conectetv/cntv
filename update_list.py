@@ -9,7 +9,7 @@ def testar_link(url):
         return False
 
 def processar():
-    url_fonte = "https://iptv-org.github.io/iptv/countries/br.m3u"
+    url_fonte = "https://github.com/conectetv/cntv/blob/main/lists/ontv.m3u"
     print("Coletando dados do iptv-org...")
     
     response = requests.get(url_fonte)
@@ -31,7 +31,7 @@ def processar():
                     canais_validos.append(url)
 
     # Escrita final
-    with open("lists/brazil.m3u", "w", encoding="utf-8") as f:
+    with open("lists/ontv.m3u", "w", encoding="utf-8") as f:
         f.write("#EXTM3U\n" + "\n".join(canais_validos))
     print("Sucesso! Lista atualizada.")
 
