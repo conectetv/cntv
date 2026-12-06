@@ -9,7 +9,7 @@ def testar_link(url):
         return False
 
 def processar():
-    url_fonte = "https://github.com/conectetv/cntv/blob/main/lists/ontv.m3u"
+    url_fonte = "https://raw.githubusercontent.com/conectetv/cntv/refs/heads/main/lists/ontv.m3u"
     print("Coletando dados do iptv-org...")
     
     response = requests.get(url_fonte)
