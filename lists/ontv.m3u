@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="[https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml](https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml)"
 #EXTINF:-1 tvg-id="ConecteTV.br@SD" tvg-logo="https://painel.conectetv.com/brand/conectetv-login-on-dark.svg" group-title="General", ConecteTV (1080p)
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8
 #EXTINF:-1 tvg-id="ConecteTV.br@SD" tvg-logo="https://painel.conectetv.com/brand/conectetv-login-on-dark.svg" group-title="General", BrasilGov (1080p)
