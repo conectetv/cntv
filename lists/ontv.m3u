@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ConecteTV.br" tvg-logo="https://instagram.fsod12-1.fna.fbcdn.net/v/t51.82787-19/942595113_18651632275003279_376965383976574359_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GCncLjiPlzuMj0NCAJfdivwEQDsFbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=zRHmmol1AkIQ7kNvwFbM66b&_nc_oc=AdoHrbWOzQpKJ3lsJN-HoqV2jzYIjGfsJM9AcoK9ykxnkw1dBuzWL1_IRzzkiJEfo0g&_nc_zt=24&_nc_ht=instagram.fsod12-1.fna&_nc_gid=y-rKvpy0kGbTIWEv7bOIYw&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV9GrxEC4Es9KYC6LUVDM_aMecPVgVCKGi5P0z6G6rwLw&oe=6B1BAF6B" group-title="General", ConecteTV (1080p)
+#EXTINF:-1 tvg-id="ConecteTV.br@SD" tvg-logo="https://painel.conectetv.com/brand/conectetv-login-on-dark.svg" group-title="General", ConecteTV (1080p)
 https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
