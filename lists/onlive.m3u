@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ConecteTV.br@SD" tvg-logo="https://painel.conectetv.com/brand/conectetv-login-on-dark.svg" group-title="General", ConecteTV (1080p)
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8
+#EXTINF:-1 tvg-id="ConecteTV.br@SD" tvg-logo="https://painel.conectetv.com/brand/conectetv-login-on-dark.svg" group-title="General", ConecteTV (1080p)
+https://linear-abc-akc-na-west-1.media.dssott.com/dvt2=exp=1796754489~url=%2Flas1%2Fva01%2Fdisneyplus%2Fchannel%2Fc8deb59c-b15f-40a1-8e1f-4866adf2d18e-1793353151708%2F~psid=52c8bf3c-5693-40bc-8fbe-a3d9249ad62e~did=3a55ff18-efe6-49d5-bc95-262882d32210~country=BR~kid=k02~hmac=1cbc99f8e2923f3e6fb8986abbb4c4e97cef357e9c17762340a74af090cf9b04/las1/va01/disneyplus/channel/c8deb59c-b15f-40a1-8e1f-4866adf2d18e-1793353151708/cmaf-cenc-ctr-3500K/3500_hdri_slide.m3u8
